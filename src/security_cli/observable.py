@@ -42,7 +42,6 @@ class ObservableType(ValidatedEnum):
 
     @classmethod
     def from_observable_value(cls, value: str):
-        # Sort by priority (lower = higher priority)
         sorted_members = sorted(cls, key=lambda x: x.priority)
         for member in sorted_members:
             if member.validate(value):

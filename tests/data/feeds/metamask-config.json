@@ -1,0 +1,7 @@
+{
+  "version": 2,
+  "tolerance": 1,
+  "fuzzylist": ["example.org", "wallet.example.org"],
+  "whitelist": ["tools.example.org", "swap.example.org"],
+  "blacklist": ["metamask-login.example.com", "wallet-drain.example.net", "airdrop-claim.example.org"]
+}

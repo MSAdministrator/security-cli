@@ -1,0 +1,5 @@
+# AlienVault IP reputation generic list
+#
+192.0.2.11 # Malicious Host KR,,37.5111999512,126.974098206
+198.51.100.21 # Scanning Host CN,,24.4797992706,118.08190155
+203.0.113.31 # Malicious Host IN,Gurgaon,28.4666996002,77.0333023071

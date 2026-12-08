@@ -1,0 +1,4 @@
+#ip,ioc
+192.0.2.15,Possible Cobaltstrike C2 IP
+198.51.100.25,Possible Metasploit C2 IP
+192.0.2.14,Possible Cobaltstrike C2 IP

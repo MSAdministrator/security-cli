@@ -1,0 +1,7 @@
+# SpyDI Threat Intel - Malicious Domains
+# https://github.com/spydisec/spydithreatintel
+#
+lure.example.site
+billing-update.example.com
+
+  padded.example.ru
