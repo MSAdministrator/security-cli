@@ -1,0 +1,7 @@
+# abuseipdb-s100-365d.ipv4
+# Aggregated blocklist of IPs reported with confidence 100 over 365 days
+#
+192.0.2.10       # JP  AS64496   Example Net,Inc.
+198.51.100.20    # TH  AS64497   Example Telecom Company Limited
+
+203.0.113.30     # US  AS64498   Example Hosting

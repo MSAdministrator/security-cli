@@ -1,0 +1,3 @@
+ftp://192.0.2.19/iptv/view.html
+http://webhost.example.net/yahoo/login.php?.intl=us&.lang=en-us
+https://login-verify.example.com/

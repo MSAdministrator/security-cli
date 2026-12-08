@@ -1,0 +1,5 @@
+http://allegro.example.com
+http://olx.example.net
+
+not-a-url-line
+https://shop.example.org/login

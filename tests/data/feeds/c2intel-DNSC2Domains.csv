@@ -1,0 +1,3 @@
+#domain,ioc,ip,ns
+"c2-dns.example.com","Possible Cobaltstrike DNS C2 Domain","192.0.2.14","ns.1.3.c2-dns.example.com ns.1.4.c2-dns.example.com"
+"beacon.example.net","Possible Cobaltstrike DNS C2 Domain","198.51.100.24","at1.beacon.example.net at2.beacon.example.net"

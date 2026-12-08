@@ -1,0 +1,4 @@
+2026-12-08 00:00:47,PhishStats,domain,haritrade.example.com,#phishing,https://x.com/PhishStats/status/2130090176802144462
+2026-12-08 00:00:47,PhishStats,url,https://haritrade.example.com,#phishing,https://x.com/PhishStats/status/2130090176802144462
+2026-12-08 00:00:47,PhishStats,ip,192.0.2.21,#phishing #scam,https://x.com/PhishStats/status/2130090176802144462
+2026-12-08 00:01:02,SomeUser,sha256,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,#malware,https://x.com/SomeUser/status/2130090176802144463
